@@ -92,7 +92,7 @@ function setCCForTarget {
 			# oldest supported macOS matches config/mac.gypi.
 			local MAC_SDK_PATH="$(xcrun --sdk macosx --show-sdk-path)"
 			if [ "${ARCH}" == "arm64" ] ; then
-				OSXMIN="11.0"
+				OSXMIN="12.0"
 			else
 				OSXMIN="10.13"
 			fi

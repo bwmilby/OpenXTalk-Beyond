@@ -511,7 +511,7 @@ jobs:
           # there; it selects AppKit's behaviour), and hold this
           # architecture, with no exception.
           python3 tools/ci/check_macho_floor.py "$R" --arch "$ARCH" \
-            --minos arm64=11.0 --minos x86_64=11.0 --sdk 11.0 \
+            --minos arm64=12.0 --minos x86_64=12.0 --sdk 12.0 \
             --exclude '*.a' --exclude '*.dSYM' --exclude '*.hmap'
 
       - name: Smoke test (server engine)
@@ -892,7 +892,7 @@ jobs:
           check CFBundleExecutable OXT-Beyond
           check CFBundleShortVersionString "$VERSION"
           check CFBundleIconFile OXT-Beyond.icns
-          check LSMinimumSystemVersion 11.0
+          check LSMinimumSystemVersion 12.0
           check LSArchitecturePriority:0 arm64
           check LSArchitecturePriority:1 x86_64
           check UTExportedTypeDeclarations:0:UTTypeTagSpecification:public.filename-extension:0 oxtstack

@@ -18,7 +18,7 @@
 		# where, and no Mac older than macOS 13 among the CI runners to
 		# find it on. So an Intel Mac below macOS 11 is now refused by
 		# macOS itself, with its own message, instead (seth, 8 Nov 2026)
-		'mac_deployment_target': '11.0',
+		'mac_deployment_target': '12.0',
 	},
 
 	'xcode_config_file': '../version',
@@ -98,7 +98,7 @@
 							'-Wl,-platform_version',
 							'-Wl,macos',
 							'-Wl,<(mac_deployment_target)',
-							'-Wl,11.0',
+							'-Wl,12.0',
 						],
 					},
 				},
